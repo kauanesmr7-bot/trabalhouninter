@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferramentas da Programação Web - Trabalho Prático</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="nav-logo">Programação Web</h1>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sobre" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projetos" class="nav-link">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Ferramentas da Programação Web</h1>
+                <p class="hero-subtitle">Trabalho Prático - Centro Universitário Internacional UNINTER</p>
+                <p class="hero-description">
+                    Este site foi desenvolvido como parte da atividade prática da disciplina 
+                    Ferramentas da Programação Web, demonstrando conhecimentos em HTML, CSS e 
+                    técnicas modernas de desenvolvimento web.
+                </p>
+                <button class="cta-button" onclick="scrollToSection('sobre')">Saiba Mais</button>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="container">
+                <h2 class="section-title">Sobre o Projeto</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">🎯</div>
+                        <h3>Objetivo</h3>
+                        <p>Demonstrar competências em desenvolvimento web front-end utilizando HTML5, CSS3 e JavaScript moderno.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">🛠️</div>
+                        <h3>Tecnologias</h3>
+                        <p>HTML5 semântico, CSS3 com Flexbox e Grid, JavaScript ES6+, design responsivo e acessível.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">📱</div>
+                        <h3>Responsividade</h3>
+                        <p>Layout adaptável para diferentes dispositivos, garantindo uma experiência consistente em todas as telas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="projects">
+            <div class="container">
+                <h2 class="section-title">Recursos Implementados</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">HTML5</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Estrutura Semântica</h3>
+                            <p>Utilização de tags semânticas do HTML5 para melhor estruturação e acessibilidade do conteúdo.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">CSS3</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Estilização Moderna</h3>
+                            <p>CSS3 com Flexbox, Grid Layout, animações e transições suaves para uma experiência visual rica.</p>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">JS</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Interatividade</h3>
+                            <p>JavaScript para navegação suave, menu responsivo e interações dinâmicas com o usuário.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <div class="container">
+                <h2 class="section-title">Informações Acadêmicas</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <strong>Instituição:</strong> Centro Universitário Internacional UNINTER
+                        </div>
+                        <div class="info-item">
+                            <strong>Escola:</strong> Escola Superior Politécnica
+                        </div>
+                        <div class="info-item">
+                            <strong>Disciplina:</strong> Ferramentas da Programação Web
+                        </div>
+                        <div class="info-item">
+                            <strong>Ano:</strong> 2024
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Demonstração de Formulário</h3>
+                        <form class="form">
+                            <div class="form-group">
+                                <label for="nome">Nome:</label>
+                                <input type="text" id="nome" name="nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mensagem">Mensagem:</label>
+                                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-button">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 - Trabalho Prático de Ferramentas da Programação Web - UNINTER</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
